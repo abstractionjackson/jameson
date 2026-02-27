@@ -3,7 +3,8 @@
 {{/* Hero */}}
 <section class="hero">
   <div class="hero-inner">
-    <p class="hero-tagline">{{ site.Params.tagline }}</p>
+    <h1 class="hero-heading">{{ .Params.hero.heading }}</h1>
+    <p class="hero-tagline">{{ .Params.hero.subheading }}</p>
   </div>
 </section>
 
@@ -11,9 +12,16 @@
 <section class="about" id="about">
   <div class="section-inner">
     <p class="section-eyebrow">About</p>
-    <h2>{{ .Params.about.heading }}</h2>
-    <div class="about-body">
-      {{ .Params.about.body | markdownify }}
+    <div class="about-grid">
+      <div class="about-content">
+        <h2>{{ .Params.about.heading }}</h2>
+        <div class="about-body">
+          {{ .Params.about.body | markdownify }}
+        </div>
+      </div>
+      <div class="about-photo">
+        <img src="/images/chase-millea.jpg" alt="{{ site.Params.founderName }}" />
+      </div>
     </div>
   </div>
 </section>

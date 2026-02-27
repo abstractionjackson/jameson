@@ -2,6 +2,10 @@
 title: "Jameson PLLC"
 description: "Strategic, hands-on counsel for entrepreneurs and businesses ready to grow."
 
+hero:
+  heading: "Turning Legal Complexity Into Clear Opportunity"
+  subheading: "Strategic, hands-on counsel for entrepreneurs and businesses ready to grow."
+
 about:
   heading: "Legal Guidance for Entrepreneurs Who Think Big"
   body: |
