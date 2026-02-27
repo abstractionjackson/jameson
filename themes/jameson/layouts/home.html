@@ -1,7 +1,7 @@
 {{ define "main" }}
 
 {{/* Hero */}}
-<section class="hero">
+<section class="hero" style="background-image: url('{{ "images/hero.png" | relURL }}')">
   <div class="hero-inner">
     <h1 class="hero-heading">{{ .Params.hero.heading }}</h1>
     <p class="hero-tagline">{{ .Params.hero.subheading }}</p>
@@ -20,7 +20,7 @@
         </div>
       </div>
       <div class="about-photo">
-        <img src="/images/chase-millea.jpg" alt="{{ site.Params.founderName }}" />
+        <img src="{{ "images/chase-millea.jpg" | relURL }}" alt="{{ site.Params.founderName }}" />
       </div>
     </div>
   </div>
