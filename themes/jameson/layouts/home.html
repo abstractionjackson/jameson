@@ -1,0 +1,37 @@
+{{ define "main" }}
+
+{{/* Hero */}}
+<section class="hero">
+  <div class="hero-inner">
+    <p class="hero-tagline">{{ site.Params.tagline }}</p>
+  </div>
+</section>
+
+{{/* About */}}
+<section class="about" id="about">
+  <div class="section-inner">
+    <p class="section-eyebrow">About</p>
+    <h2>{{ .Params.about.heading }}</h2>
+    <div class="about-body">
+      {{ .Params.about.body | markdownify }}
+    </div>
+  </div>
+</section>
+
+{{/* Services */}}
+<section class="services" id="services">
+  <div class="section-inner">
+    <p class="section-eyebrow">{{ .Params.services.eyebrow }}</p>
+    <h2>{{ .Params.services.heading }}</h2>
+    <div class="services-grid">
+      {{ range .Params.services.items }}
+      <div class="service-card">
+        <h3>{{ .title }}</h3>
+        <p>{{ .description }}</p>
+      </div>
+      {{ end }}
+    </div>
+  </div>
+</section>
+
+{{ end }}

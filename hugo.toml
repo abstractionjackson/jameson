@@ -1,0 +1,26 @@
+baseURL = 'https://jamesonpllc.com/'
+languageCode = 'en-us'
+title = 'Jameson'
+theme = 'jameson'
+
+[params]
+  tagline = "Strategic, hands-on counsel for entrepreneurs and businesses ready to grow."
+  founderName = "Chase Millea"
+  founderTitle = "Founder, Jameson PLLC"
+  email = "chase@jamesonpllc.com"
+  phone = ""
+  barAdmissions = "Admitted in Arizona and Colorado"
+
+[menus]
+  [[menus.main]]
+    name = "About"
+    url = "#about"
+    weight = 1
+  [[menus.main]]
+    name = "Services"
+    url = "#services"
+    weight = 2
+  [[menus.main]]
+    name = "Contact"
+    url = "#contact"
+    weight = 3

@@ -1,0 +1,17 @@
+<footer class="site-footer" id="contact">
+  <div class="footer-inner">
+    <div class="footer-brand">
+      <span class="site-logo">{{ site.Title }}</span>
+      <p>{{ site.Params.tagline }}</p>
+    </div>
+    <div class="footer-contact">
+      {{ with site.Params.email }}
+      <a href="mailto:{{ . }}">{{ . }}</a>
+      {{ end }}
+      <p>{{ site.Params.barAdmissions }}</p>
+    </div>
+    <div class="footer-copy">
+      <p>&copy; {{ now.Year }} Jameson PLLC. All rights reserved.</p>
+    </div>
+  </div>
+</footer>
